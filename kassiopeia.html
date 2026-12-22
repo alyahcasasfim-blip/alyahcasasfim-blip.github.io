@@ -125,6 +125,39 @@ body:has(.chap){background:#fff}
 .ph{height:360px;border-radius:22px}.w,.p{height:auto;width:80vw}}
 @media(max-width:520px){.ia{grid-template-columns:1fr;gap:28px;text-align:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .ph{scale:1;opacity:1;transition:none}@view-transition{navigation:none}}
+
+/* Accueil : outils, avantages, CV */
+main>:nth-child(7){z-index:4}main>:nth-child(6){z-index:5}main>:nth-child(5){z-index:6}main>:nth-child(4){z-index:7}main>:nth-child(3){z-index:8}main>:nth-child(2){z-index:9}main>:nth-child(1){z-index:10}main>:nth-child(8){z-index:3}
+.hero img{width:clamp(168px,17vw,208px)}.tag{margin-bottom:0}
+#menu .cols{grid-template-columns:1.1fr 2fr 1fr}#menu .subs{grid-template-columns:1fr 1fr}
+.duo-l{display:grid;gap:12px;align-content:start}
+.outils{display:flex;flex-wrap:wrap;justify-content:center;gap:32px 44px;margin-top:48px}
+.outils li{display:grid;justify-items:center;gap:12px;width:92px;font-size:.95rem}
+.outils img{width:56px;height:56px;object-fit:contain;border-radius:12px}
+#reseaux{margin-top:88px}#reseaux .tags{justify-content:center;margin:36px auto 0;max-width:720px}#reseaux .tags li{padding:9px 22px}
+.ia li{display:flex;flex-direction:column}
+.ia .plus{color:var(--ink);font-weight:600;margin-top:auto;padding-top:16px;border-top:1px solid #dcbcc7}
+.ia p+.plus{margin-top:18px}
+#projets .tile.lmdt{background:var(--pale)}
+.dl{margin-top:30px}
+.sheet{background:#fff;border-radius:32px;margin-top:44px;padding:clamp(26px,5vw,64px);display:grid;grid-template-columns:1fr 1.9fr;gap:0 48px;font-size:.93rem;line-height:1.7}
+.sheet header{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;gap:20px 44px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:40px}
+.sheet header img{width:170px;height:auto;display:block}
+.sheet h3{font-size:clamp(2.2rem,4.6vw,3.3rem)}
+.poste{color:var(--rose-txt);font-weight:600;letter-spacing:.16em;text-transform:uppercase;margin:8px 0 2px}
+.cand{font-style:italic;color:var(--soft);margin-bottom:16px}
+.sheet .l{border-right:1px solid var(--line);padding:4px 28px 0 0}
+.sheet h4{font:400 1.45rem/1.2 "DM Serif",Georgia,serif;color:var(--rose-txt);margin:34px 0 12px}
+.sheet .l p+p{margin-top:12px}.sheet b{font-weight:600}
+.mini{display:grid;grid-template-columns:repeat(4,34px);gap:14px}
+.mini img{width:34px;height:34px;object-fit:contain;border-radius:8px}
+.xp+.xp{margin-top:26px}
+.puce{margin-top:8px;display:grid;gap:5px}.puce li{padding-left:16px;position:relative}
+.puce li:before{content:"";position:absolute;left:0;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--rose)}
+@media(max-width:820px){#menu .cols,#menu .subs{grid-template-columns:1fr}.duo-l{gap:8px}
+.outils{gap:26px 20px}#reseaux{margin-top:64px}
+.sheet{grid-template-columns:1fr;border-radius:26px}.sheet .l{border:0;padding:0}.sheet .r{order:0}}
+@media(max-width:520px){.sheet header{grid-template-columns:1fr}.sheet header img{width:130px}.poste{letter-spacing:.08em}.ia .plus{border:0;padding-top:0;margin-top:10px!important}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -132,15 +165,14 @@ body:has(.chap){background:#fff}
 <header id="bar">
 <div class="wrap barin"><a class="brand" href="./">Alyah Casas</a><span id="here" aria-hidden="true"></span>
 <button id="mb" type="button" aria-expanded="false" aria-controls="menu">Menu</button></div>
-<nav id="menu" aria-label="Menu principal" hidden><div class="wrap cols"><div class="col"><a class="top" href="./#portfolio">Portfolio</a><div class="subs"><div><a class="sub" href="la-maison-des-travaux.html">La Maison des Travaux</a><ul><li><a href="la-maison-des-travaux.html#reseaux-sociaux">Réseaux sociaux</a></li><li><a href="la-maison-des-travaux.html#calendrier-avent">Calendrier de l’avent TikTok</a></li><li><a href="la-maison-des-travaux.html#articles-seo">Articles et SEO</a></li><li><a href="la-maison-des-travaux.html#fiche-google">Fiche Google</a></li><li><a href="la-maison-des-travaux.html#evenements">Événements artisans</a></li></ul></div><div><a class="sub" href="#haut">Kassiopeia</a><ul><li><a href="#reseaux-sociaux">Réseaux sociaux</a></li><li><a href="#newsletters">Newsletters</a></li><li><a href="#confidentiel">Kassiopeia Confidentiel</a></li><li><a href="#site-web">Site web</a></li></ul></div><div><a class="sub" href="./#ia">IA et méthodes</a></div></div></div>
-<div class="col"><a class="top" href="./#a-propos">À propos</a></div>
-<div class="col"><a class="top" href="./#cv">CV</a><ul><li><a href="./#experiences">Expériences</a></li><li><a href="./#formation">Formation</a></li><li><a href="./#competences">Compétences et outils</a></li></ul></div>
-<div class="col"><a class="top" href="./#contact">Contact</a></div></div></nav>
+<nav id="menu" aria-label="Menu principal" hidden><div class="wrap cols"><div class="col duo-l"><a class="top" href="./#a-propos">À propos</a><a class="top" href="./#outils">Outils</a><a class="top" href="./#reseaux">Réseaux sociaux</a><a class="top" href="./#ia">Mon usage de l’IA</a></div>
+<div class="col"><a class="top" href="./#projets">Projets</a><div class="subs"><div><a class="sub" href="la-maison-des-travaux.html">La Maison des Travaux</a><ul><li><a href="la-maison-des-travaux.html#reseaux-sociaux">Réseaux sociaux</a></li><li><a href="la-maison-des-travaux.html#calendrier-avent">Calendrier de l’avent TikTok</a></li><li><a href="la-maison-des-travaux.html#articles-seo">Articles et SEO</a></li><li><a href="la-maison-des-travaux.html#fiche-google">Fiche Google</a></li><li><a href="la-maison-des-travaux.html#evenements">Événements artisans</a></li></ul></div><div><a class="sub" href="#haut">Kassiopeia</a><ul><li><a href="#reseaux-sociaux">Réseaux sociaux</a></li><li><a href="#newsletters">Newsletters</a></li><li><a href="#confidentiel">Kassiopeia Confidentiel</a></li><li><a href="#site-web">Site web</a></li></ul></div></div></div>
+<div class="col duo-l"><a class="top" href="./#cv">CV</a><a class="top" href="./#contact">Me contacter</a></div></div></nav>
 </header>
 <main>
 <section id="haut" class="pan pale phero" data-nav="Kassiopeia"><div class="wrap"><div><h1>Kassiopeia</h1><p class="role">Assistante web et marketing en CDD<br>Depuis septembre 2026, après un an de stage</p><p class="intro">Une marque de bijoux de Cherbourg. Je crée ses contenus et je mène des actions de marketing digital pour développer les ventes en ligne.</p></div></div></section>
 <section class="chap" id="reseaux-sociaux" data-nav="Réseaux sociaux"><div class="wrap ctop"><div><h2>Réseaux sociaux</h2><p>Des stories, des posts et des carrousels qui mettent en scène les bijoux et leurs pierres.</p></div></div><div class="strip" tabindex="0" role="group" aria-label="Visuels : Réseaux sociaux"><div class="ph s" style="--i:0"><span>Story ou reel à venir</span></div><div class="ph c" style="--i:1"><span>Post ou carrousel à venir</span></div><div class="ph s" style="--i:2"><span>Story ou reel à venir</span></div><div class="ph s" style="--i:3"><span>Story ou reel à venir</span></div><div class="ph c" style="--i:4"><span>Post ou carrousel à venir</span></div></div></section><section class="chap" id="newsletters" data-nav="Newsletters"><div class="wrap ctop"><div><h2>Newsletters</h2><p>Des e-mails écrits et mis en page avec Shopify pour accompagner les temps forts de la marque.</p></div></div><div class="strip" tabindex="0" role="group" aria-label="Visuels : Newsletters"><div class="ph n" style="--i:0"><span>Newsletter à venir</span></div><div class="ph n" style="--i:1"><span>Newsletter à venir</span></div><div class="ph n" style="--i:2"><span>Newsletter à venir</span></div></div></section><section class="chap" id="confidentiel" data-nav="Kassiopeia Confidentiel"><div class="wrap ctop"><div><h2>Kassiopeia Confidentiel</h2><p>Une vente privée en ligne, annoncée en stories et par e-mail, avec sa propre page sur le site.</p></div></div><div class="strip" tabindex="0" role="group" aria-label="Visuels : Kassiopeia Confidentiel"><div class="ph s" style="--i:0"><span>Story ou reel à venir</span></div><div class="ph w" style="--i:1"><span>Capture du site à venir</span></div><div class="ph s" style="--i:2"><span>Story ou reel à venir</span></div><div class="ph s" style="--i:3"><span>Story ou reel à venir</span></div></div></section><section class="chap" id="site-web" data-nav="Site web"><div class="wrap ctop"><div><h2>Site web</h2><p>Des offres et des événements en ligne qui donnent une raison de revenir sur la boutique.</p></div></div><div class="strip" tabindex="0" role="group" aria-label="Visuels : Site web"><div class="ph w" style="--i:0"><span>Capture du site à venir</span></div><div class="ph w" style="--i:1"><span>Capture du site à venir</span></div></div></section>
-<section class="pan pale"><div class="wrap next"><a class="tile lmdt" href="la-maison-des-travaux.html"><span class="tn">La Maison des Travaux</span><span class="tr">Chargée de communication en alternance</span><span class="go">Projet suivant</span></a><a class="btn alt" href="./#portfolio">Retour au portfolio</a></div></section>
+<section class="pan pale"><div class="wrap next"><a class="tile lmdt" href="la-maison-des-travaux.html"><span class="tn">La Maison des Travaux</span><span class="tr">Chargée de communication en alternance</span><span class="go">Projet suivant</span></a><a class="btn alt" href="./#projets">Retour aux projets</a></div></section>
 </main>
 <script>
 const mb=document.getElementById('mb'),menu=document.getElementById('menu'),here=document.getElementById('here');
