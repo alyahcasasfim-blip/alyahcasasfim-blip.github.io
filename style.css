@@ -148,3 +148,11 @@ main>:nth-child(7){z-index:4}main>:nth-child(6){z-index:5}main>:nth-child(5){z-i
 .outils{gap:26px 20px}#reseaux{margin-top:64px}
 .sheet{grid-template-columns:1fr;border-radius:26px}.sheet .l{border:0;padding:0}.sheet .r{order:0}}
 @media(max-width:520px){.sheet header{grid-template-columns:1fr}.sheet header img{width:130px}.poste{letter-spacing:.08em}.ia .plus{border:0;padding-top:0;margin-top:10px!important}}
+
+/* Blocs IA : titres, textes et traits alignes sur les memes lignes */
+.ia{row-gap:0}
+.ia li{display:grid;grid-row:span 3;grid-template-rows:subgrid}
+.ia h3{margin:0 0 12px}
+.ia .plus,.ia p+.plus{margin-top:22px}
+@media(max-width:820px){.ia li{margin-bottom:44px}}
+@media(max-width:520px){.ia li{display:block;margin-bottom:34px}.ia li:last-child{margin-bottom:0}}
